@@ -1,29 +1,46 @@
-{{name_title()}}
+<!-- User Details Table -->
+<div class="user-details-container">
+  <h1>User Details</h1>
 
-<br>
+  <table class="user-details-table">
+    <thead>
+      <tr>
+        <th>Property</th>
+        <th>Value</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>First Name</td>
+        <td>{{ firstName() }}</td>
+      </tr>
+      <tr>
+        <td>Last Name</td>
+        <td>{{ lastName() }}</td>
+      </tr>
+      <tr>
+        <td>Email</td>
+        <td>{{ email() }}</td>
+      </tr>
+      <tr>
+        <td>Age</td>
+        <td>{{ age() }}</td>
+      </tr>
+      <tr>
+        <td>Counter</td>
+        <td>
+          <span class="counter-badge">{{ counter() }}</span>
+        </td>
+      </tr>
+    </tbody>
+  </table>
 
-{{age_title()}}
-
-<br>
-<br>
-
-<!-- From Uiverse.io by Z4drus -->
-<div class="button-container">
-  <button class="button-3d">
-    <div class="button-top">
-      <span class="material-icons">❮</span>
-    </div>
-    <div class="button-bottom"></div>
-    <div class="button-base"></div>
-  </button>
-  <button class="button-3d">
-    <div class="button-top">
-      <span class="material-icons">❯</span>
-    </div>
-    <div class="button-bottom"></div>
-    <div class="button-base"></div>
-  </button>
+  <!-- Counter Control Buttons -->
+  <div class="counter-controls">
+    <button class="control-btn" (click)="increment()">Increment</button>
+    <button class="control-btn" (click)="decrement()">Decrement</button>
+    <button class="control-btn reset-btn" (click)="reset()">Reset</button>
+  </div>
 </div>
 
-
-<img src="myphoto.jpg" alt="My Photo" width="600" height="400">
+<br><br>
